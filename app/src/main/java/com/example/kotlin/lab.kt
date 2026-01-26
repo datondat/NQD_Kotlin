@@ -9,7 +9,7 @@ fun main(){
 
     printa()
     printBorder("xin chaoo",2)
-    
+    println(roll())
 }
 fun printa(){
     println ("xin chaooo")
@@ -19,4 +19,8 @@ fun printBorder(border: String, timesToRepeat: Int) {
         print(border)
     }
     println()
+}
+fun roll(): Int {
+    val randomNumber = (1..6).random()
+    return randomNumber
 }
