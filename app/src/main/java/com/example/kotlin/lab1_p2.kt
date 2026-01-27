@@ -2,6 +2,7 @@ package com.example.kotlin
 
 fun main(){
     printBorder()
+    println()
     printCakeBottom(3,5)
     val num = 4
     if (num > 4) {
